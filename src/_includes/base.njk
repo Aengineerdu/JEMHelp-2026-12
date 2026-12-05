@@ -19,9 +19,6 @@
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/assets/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
-{%- if site.testMode %}
-<script>try{var l=localStorage.getItem("jh-look");if(l)document.documentElement.setAttribute("data-look",l);var g=localStorage.getItem("jh-bg");if(g)document.documentElement.setAttribute("data-bg",g);}catch(e){}</script>
-{%- endif %}
 {%- if page.url == "/" %}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"JEMHelp","description":"{{ site.tagline }}","url":"{{ site.url }}","email":"{{ site.email }}","telephone":"+1-{{ site.phone }}","founder":{"@type":"Person","name":"James E. Mitchell","jobTitle":"Emeritus Professor of Architectural Engineering","sameAs":["{{ site.linkedin }}"]},"areaServed":["Philadelphia, PA","United States"],"priceRange":"Free for small nonprofits"}
@@ -129,25 +126,5 @@
   </div>
 </footer>
 <script src="/assets/js/find.js" defer></script>
-{%- if site.testMode %}
-<div class="look-switch" aria-label="Compare looks (test copy only)">
-  <span>Compare looks:</span>
-  <button type="button" data-set-look="sections">Section colors</button>
-  <button type="button" data-set-look="sections-titles">Colored titles</button>
-  <button type="button" data-set-look="stripe">Logo stripe</button>
-  <button type="button" data-set-look="original">Original</button>
-  <span class="ls-gap">Clouds:</span>
-  <button type="button" data-set-bg="panels">Behind text</button>
-  <button type="button" data-set-bg="heads">Title bands only</button>
-  <button type="button" data-set-bg="none">None</button>
-</div>
-<script>
-(function(){var r=document.documentElement,b=document.querySelectorAll("[data-set-look]");
-function mark(){b.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.setLook===r.getAttribute("data-look"));});}
-b.forEach(function(x){x.addEventListener("click",function(){r.setAttribute("data-look",x.dataset.setLook);try{localStorage.setItem("jh-look",x.dataset.setLook);}catch(e){}mark();});});mark();
-var c=document.querySelectorAll("[data-set-bg]");function markc(){c.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.setBg===r.getAttribute("data-bg"));});}
-c.forEach(function(x){x.addEventListener("click",function(){r.setAttribute("data-bg",x.dataset.setBg);try{localStorage.setItem("jh-bg",x.dataset.setBg);}catch(e){}markc();});});markc();})();
-</script>
-{%- endif %}
 </body>
 </html>
