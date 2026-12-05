@@ -1,0 +1,35 @@
+---
+title: Technology & AI
+description: Guides to free and low-cost software, including AI, for small nonprofit offices, and how I can help you choose and use it.
+hub: true
+updated: 2025-04-05
+---
+
+I've worked with computers for almost fifty years, starting with mainframes and changing with the industry. I ran an architectural business that was "ahead of the curve" in its use of computers, and integrated computers into my teaching for 30 years. I've been at it long enough to be relatively immune to fads. I focus on what makes sense to the end user, not the latest cool tool.
+
+There is an almost bewildering array of useful free and low-cost software that can make most organizations more productive. No one can keep track of it all, but I've spent a great deal of time looking at it and experimenting to find what's useful.
+
+What I bring to a nonprofit is the ability to listen, understand what's important to you, and then recommend possible solutions. I weigh not only the cost of hardware and software but also training and upkeep. I'm comfortable with both Windows and Mac.
+
+## Where I can help
+
+### Choosing applications for a small office
+
+- **Office suites:** Microsoft 365, Google Workspace, OpenOffice
+- **Small-office databases:** FileMaker, Microsoft Access, OpenOffice Base, simple online databases. Large databases such as Oracle or MySQL are beyond my scope.
+- **Image tools:** Adobe Suite, GIMP (a free Photoshop substitute), Paint.NET, Canvas and many others
+- **Website creation:** WordPress, Google Sites, wikis and the like
+- **BIM and CAD:** Revit, AutoCAD. These rarely matter in a small office but can during a construction project.
+- **Efficiency utilities:** clipboard helpers, file synchronization, backup and more
+- **AI tools:** Google Gemini, Claude, Perplexity and Copilot for research and search
+
+### Choosing hardware
+
+- **Computers suited to the job,** balancing first cost against running cost. Most machines from major makers are very good, but specific needs can still matter: graphics cards, monitors, external disks.
+- **Small networks and internet connections.** Large networks and servers take specialized knowledge and are beyond my scope.
+
+### Low-cost and free technology
+
+Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advantage of its bargains on software and hardware.
+
+## The guides

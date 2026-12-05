@@ -1,0 +1,19 @@
+---
+title: Search
+description: Search every page of the JEMHelp website.
+permalink: /search/
+toc: false
+nofind: true
+eleventyExcludeFromCollections: true
+---
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet">
+<div id="search" class="search-page"></div>
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    var ui = new PagefindUI({ element: "#search", showSubResults: true, showImages: false, resetStyles: false,
+      baseUrl: document.querySelector('link[rel="stylesheet"][href$="site.css"]').getAttribute("href").replace("assets/css/site.css", "") });
+    var q = new URLSearchParams(location.search).get("q");
+    if (q) ui.triggerSearch(q);
+  });
+</script>

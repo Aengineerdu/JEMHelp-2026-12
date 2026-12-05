@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" data-look="{{ site.look or 'original' }}" data-bg="{{ site.background or 'none' }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{%- set pageTitle = (title + " | " + site.name) if (title and page.url != "/") else (site.name + ": " + site.tagline) %}
+<title>{{ pageTitle }}</title>
+<meta name="description" content="{{ description or site.tagline }}">
+{%- if site.testMode %}
+<meta name="robots" content="noindex, nofollow">
+{%- endif %}
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ title or site.name }}">
+<meta property="og:description" content="{{ description or site.tagline }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}/assets/img/jemhelp-logo.png">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/site.css">
+{%- if site.testMode %}
+<script>try{var l=localStorage.getItem("jh-look");if(l)document.documentElement.setAttribute("data-look",l);var g=localStorage.getItem("jh-bg");if(g)document.documentElement.setAttribute("data-bg",g);}catch(e){}</script>
+{%- endif %}
+{%- if page.url == "/" %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"JEMHelp","description":"{{ site.tagline }}","url":"{{ site.url }}","email":"{{ site.email }}","telephone":"+1-{{ site.phone }}","founder":{"@type":"Person","name":"James E. Mitchell","jobTitle":"Emeritus Professor of Architectural Engineering","sameAs":["{{ site.linkedin }}"]},"areaServed":["Philadelphia, PA","United States"],"priceRange":"Free for small nonprofits"}
+</script>
+{%- endif %}
+</head>
+<body class="{{ bodyClass or 'page' }}" data-section="{{ section or 'home' }}">
+<script>document.documentElement.className="js";</script>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="/" aria-label="JEMHelp home"><img src="/assets/img/jemhelp-logo.png" alt="JEMHelp: help for small nonprofits" width="512" height="184"></a>
+    <form class="site-search" action="/search/" role="search">
+      <label class="visually-hidden" for="q">Search this site</label>
+      <input id="q" name="q" type="search" placeholder="Search this site" autocomplete="off">
+      <button type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </form>
+  </div>
+  <nav class="site-nav" aria-label="Main menu">
+    <div class="wrap">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      <ul id="nav-list">
+      {%- for item in nav %}
+        {%- set current = (page.url == item.url) or (item.url != "/" and page.url.startsWith(item.url)) %}
+        <li data-section="{{ (item.url | replace('/', '')) or 'home' }}"><a href="{{ item.url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+      {%- endfor %}
+        <li class="nav-cta"><a href="/about/how-i-help/">Ask Jim</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+{%- if bodyClass == "home" %}
+{{ content | safe }}
+{%- else %}
+  <div class="wrap page-grid{% if toc != false and (content | toc | length) > 4 %} has-toc{% endif %}">
+    <article class="page-body" data-pagefind-body>
+      <header class="page-head">
+      {%- if section and sections[section] and not hub %}
+      <p class="breadcrumb"><a href="{{ sections[section].url }}">{{ sections[section].label }}</a>{% if parent %} <span aria-hidden="true">›</span> <a href="{{ parent.url }}">{{ parent.label }}</a>{% endif %}</p>
+      {%- endif %}
+      <h1>{{ title }}</h1>
+      {%- if description %}<p class="lead">{{ description }}</p>{% endif %}
+      </header>
+      {%- if not nofind %}
+      <div class="find-bar" data-pagefind-ignore>
+        <label for="find-input">Find on this page</label>
+        <input id="find-input" type="search" placeholder="Type a word…" autocomplete="off">
+        <span class="find-count" aria-live="polite"></span>
+        <button type="button" class="find-prev" aria-label="Previous match">↑</button>
+        <button type="button" class="find-next" aria-label="Next match">↓</button>
+      </div>
+      {%- endif %}
+      <div class="prose">
+{{ content | safe }}
+      </div>
+      {%- if hub %}
+      <div class="card-grid" data-pagefind-ignore>
+      {%- for p in collections.all | inSection(section) %}
+        <a class="card" href="{{ p.url }}"><span class="card-title">{{ p.data.title }}</span><span class="card-text">{{ p.data.description }}</span></a>
+      {%- endfor %}
+      </div>
+      {%- endif %}
+      {%- if not nofind %}
+      <aside class="next-step" data-pagefind-ignore>
+        <p><strong>Have a question about this for your nonprofit?</strong> Small nonprofits are usually helped at no charge.</p>
+        <a class="button" href="/about/how-i-help/">Ask Jim</a>
+      </aside>
+      {%- endif %}
+      {%- if updated %}<p class="updated" data-pagefind-ignore>Last updated {{ updated | readableDate }}</p>{% endif %}
+    </article>
+    {%- set items = content | toc %}
+    {%- if toc != false and items.length > 4 %}
+    <nav class="toc" aria-label="On this page" data-pagefind-ignore>
+      <p class="toc-title">On this page</p>
+      <ol>
+      {%- for it in items %}<li><a href="#{{ it.id }}">{{ it.text | safe }}</a></li>{% endfor %}
+      </ol>
+    </nav>
+    {%- endif %}
+  </div>
+{%- endif %}
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-name">JEMHelp</p>
+      <p>{{ site.tagline }}. Independent volunteer consulting by James E. Mitchell, Philadelphia.</p>
+    </div>
+    <div>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{{ site.phone }}<br><a href="{{ site.linkedin }}">LinkedIn</a></p>
+    </div>
+    <div>
+      <ul class="footer-links">
+        <li><a href="/about/how-i-help/">How I help and fees</a></li>
+        <li><a href="/about/testimonials/">Testimonials</a></li>
+        <li><a href="/search/">Search the site</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/find.js" defer></script>
+{%- if site.testMode %}
+<div class="look-switch" aria-label="Compare looks (test copy only)">
+  <span>Compare looks:</span>
+  <button type="button" data-set-look="sections">Section colors</button>
+  <button type="button" data-set-look="sections-titles">Colored titles</button>
+  <button type="button" data-set-look="stripe">Logo stripe</button>
+  <button type="button" data-set-look="original">Original</button>
+  <span class="ls-gap">Clouds:</span>
+  <button type="button" data-set-bg="panels">Behind text</button>
+  <button type="button" data-set-bg="heads">Title bands only</button>
+  <button type="button" data-set-bg="none">None</button>
+</div>
+<script>
+(function(){var r=document.documentElement,b=document.querySelectorAll("[data-set-look]");
+function mark(){b.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.setLook===r.getAttribute("data-look"));});}
+b.forEach(function(x){x.addEventListener("click",function(){r.setAttribute("data-look",x.dataset.setLook);try{localStorage.setItem("jh-look",x.dataset.setLook);}catch(e){}mark();});});mark();
+var c=document.querySelectorAll("[data-set-bg]");function markc(){c.forEach(function(x){x.setAttribute("aria-pressed",x.dataset.setBg===r.getAttribute("data-bg"));});}
+c.forEach(function(x){x.addEventListener("click",function(){r.setAttribute("data-bg",x.dataset.setBg);try{localStorage.setItem("jh-bg",x.dataset.setBg);}catch(e){}markc();});});markc();})();
+</script>
+{%- endif %}
+</body>
+</html>

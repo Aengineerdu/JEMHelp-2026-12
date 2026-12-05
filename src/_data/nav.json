@@ -1,0 +1,8 @@
+[
+  { "label": "Home", "url": "/" },
+  { "label": "Technology & AI", "url": "/technology/" },
+  { "label": "Buildings", "url": "/buildings/" },
+  { "label": "Nonprofit Boards", "url": "/boards/" },
+  { "label": "Faculty & Courses", "url": "/faculty/" },
+  { "label": "About", "url": "/about/" }
+]
