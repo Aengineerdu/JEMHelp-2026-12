@@ -2,7 +2,7 @@
 title: Principles for Choosing Technology
 description: The assumptions, principles and requirements I use when recommending any tool or process to a small nonprofit, from mission fit to life-cycle cost.
 order: 7
-updated: 2021-12-02
+updated: 2026-12-05
 ---
 
 When I evaluate a tool or process to recommend, I'm guided by the assumptions, principles and requirements below. Every organization is unique, so their relative importance will vary and other criteria may be critical. That's why discussing your specific needs helps.

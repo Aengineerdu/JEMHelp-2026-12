@@ -2,6 +2,7 @@
 title: Courses for Everyday Users
 description: Jim Mitchell's hands-on courses on AI and everyday technology for older adults and other non-technical users, with course materials and exercises.
 order: 3
+updated: 2026-12-05
 ---
 
 I teach hands-on courses for everyday users, often residents of my building and other older adults. The materials are open to anyone.

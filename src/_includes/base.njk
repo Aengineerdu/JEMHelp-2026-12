@@ -59,6 +59,7 @@
 <main id="main">
 {%- if bodyClass == "home" %}
 {{ content | safe }}
+  {%- if updated %}<div class="wrap"><p class="updated home-updated" data-pagefind-ignore>Last updated {{ updated | readableDate }}</p></div>{% endif %}
 {%- else %}
   <div class="wrap page-grid{% if toc != false and (content | toc | length) > 4 %} has-toc{% endif %}">
     <article class="page-body" data-pagefind-body>

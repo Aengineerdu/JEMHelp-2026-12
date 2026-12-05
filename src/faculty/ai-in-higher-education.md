@@ -2,7 +2,7 @@
 title: AI in Higher Education
 description: An engineering professor's advice to faculty on adapting to AI, with tools grouped by how much effort they take to learn, from chat boxes and NotebookLM to vibe-coding.
 order: 1
-updated: 2026-02-02
+updated: 2026-12-05
 ---
 
 I was an engineering professor for 30 years. Here I offer advice to my colleagues that may help them adapt to the new world of AI. As of February 2026 it is very much a work in progress, so expect changes.
@@ -49,7 +49,7 @@ I focus on Google's tools because I've found them the most generally useful, but
 **Verified document collections (RAG):** [NotebookLM](https://notebooklm.google.com/)
 
 - Useful for paper writing and FAQs.
-- My notebooks and documents on education and research, *all with a large AI-generated component:*
+- My notebooks and documents on education and research, *all with a large AI-generated component.* The notebooks are free, but Google asks you to sign in with any Google account to open them.
     - [Best Practices for Summative Assessment in Large-Scale STEM Higher Education: Navigating the AI Paradigm](https://docs.google.com/document/d/1aEt-DDyQEDf_ftWzo8Y-0q-PlqNwlr4FLS75KMNS9yQ/edit?usp=sharing) (January 2026)
     - [State-of-the-art education research and teaching tips](https://notebooklm.google.com/notebook/6fd00679-5042-48ad-afdf-c68638c827b7) (December 2025)
     - [AI in STEM Higher Education Teaching](https://notebooklm.google.com/notebook/ebeddd4c-3afa-400b-b323-5fd1830d1434) (January 2026)
@@ -64,7 +64,7 @@ I focus on Google's tools because I've found them the most generally useful, but
 
 **Code-generation tools ("vibe-coding"),** such as Google [Antigravity](https://antigravity.google/) or [Claude Code](https://claude.com/product/claude-code). With a few hours of effort you can create:
 
-- Customized interfaces, such as my [Prompt Generator](https://sites.google.com/jemhelp.net/site-pages/prompt-generator)
+- Customized interfaces, such as a prompt generator that builds a well-structured prompt from a few questions. I built one, but the models have since become much better at handling plain, conversational prompts, so tools like it matter less than they did.
 - Rapid physics and STEM simulation prototypes (see my [AI-built simulations](/faculty/ai-built-simulations/))
 - Verifiable AI and ethics tools (the "trust" layer)
 - Orchestrated autonomous agents

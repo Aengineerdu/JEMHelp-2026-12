@@ -2,6 +2,7 @@
 title: Testimonials
 description: What nonprofits in nine states say about working with Jim Mitchell on Microsoft Teams, Google Workspace, databases, cloud storage and buildings.
 order: 2
+updated: 2026-12-05
 ---
 
 ## MusiCoLab: Google Workspace setup, 2026

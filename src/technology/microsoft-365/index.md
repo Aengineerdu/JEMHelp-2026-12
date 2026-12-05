@@ -4,7 +4,7 @@ description: What Microsoft 365 is, where files belong in OneDrive, Teams and Sh
 order: 3
 parent: false
 sub: false
-updated: 2024-06-19
+updated: 2026-12-05
 ---
 
 <div class="callout">

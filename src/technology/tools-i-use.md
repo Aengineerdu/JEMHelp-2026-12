@@ -2,7 +2,7 @@
 title: Software and Utilities I Use
 description: The databases, productivity tools, building software and everyday utilities Jim Mitchell uses and can advise on beyond Microsoft 365.
 order: 5
-updated: 2025-08-24
+updated: 2026-12-05
 ---
 
 I've built skills in specific software that may be useful beyond Microsoft 365.

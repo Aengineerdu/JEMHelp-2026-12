@@ -2,12 +2,13 @@
 title: Small Nonprofit Boards
 description: An AI mentor, built in Google NotebookLM from more than 150 sources, on how small nonprofits and their boards should work as they grow from founding to 15–20 staff.
 hub: true
-updated: 2025-12-26
+updated: 2026-12-05
 ---
 
 <div class="callout">
 <p><strong>Small Nonprofit Advice</strong> is my NotebookLM notebook of best practices for each stage of growth, from founding to 15 to 20 full-time staff. It draws on more than 150 sources found through "Deep Research."</p>
 <p><a class="button" href="{{ site.boardNotebook }}" target="_blank" rel="noopener">Open Small Nonprofit Advice ↗</a></p>
+<p class="signin-note">Free. Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
 </div>
 
 ## Why I built it

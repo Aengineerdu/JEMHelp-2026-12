@@ -2,6 +2,7 @@
 title: AI-Built Simulations
 description: Interactive engineering simulations Jim Mitchell built with Google Antigravity, from an HVAC chiller and gas compression to river pollution, structures and landmine recovery.
 order: 2
+updated: 2026-12-05
 ---
 
 I built these interactive simulations with Google Antigravity, an AI coding tool. Most are for engineers and engineering students. Each opens in your browser, with nothing to install.

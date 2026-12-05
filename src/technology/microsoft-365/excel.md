@@ -2,7 +2,7 @@
 title: "Excel: Learning and Data Handling"
 description: The best free resources for learning Excel basics, and a guide to the features that make working with data easier, from tables and lookups to pivot tables and Copilot.
 order: 2
-updated: 2025-05-12
+updated: 2026-12-05
 ---
 
 ## Learning the basics
@@ -15,7 +15,7 @@ I've reviewed the resources below and recommend them for learning the basics of 
 
 ### Mostly text
 
-- **[Excel from GCF Learn](https://edu.gcfglobal.org/en/excel/): very good.** A well-considered, clear mix of video and text. My first recommendation for getting started with Excel or reviewing it.
+- **[Excel from LearnFree (formerly GCF Learn)](https://www.learnfree.org/series/excel-foundations): very good.** A well-considered, clear mix of video and text. My first recommendation for getting started with Excel or reviewing it.
 - **[Excel Easy](https://www.excel-easy.com):** good explanations of the parts and pieces, though it doesn't start from the very beginning. Great depth if you want advanced material.
 - **[Guru99: Introduction to Excel](https://www.guru99.com/introduction-to-microsoft-excel.html):** a clear explanation with some of the "why", but it dives into detail too quickly for my taste.
 

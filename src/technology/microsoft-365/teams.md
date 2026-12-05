@@ -2,7 +2,7 @@
 title: Microsoft Teams Guide
 description: What Microsoft Teams does, how Teams and channels are organized, best practices for small nonprofits, using Copilot, and where to learn more.
 order: 1
-updated: 2026-02-03
+updated: 2026-12-05
 ---
 
 Teams is a collection of online tools that lets groups work together flexibly and securely. Here is [Microsoft's explanation](https://support.microsoft.com/en-us/topic/what-is-microsoft-teams-3de4d369-0167-8def-b93b-0eb5286d7a29). What follows are my notes on the key ideas, my recommended practices, and where to learn more.
@@ -145,7 +145,7 @@ See [where files belong](/technology/microsoft-365/#where-files-belong-onedrive-
 - **Reply in the thread** to keep the channel clean and AI summaries accurate.
 - **Check for a recap first.** If an AI recap will do, make "FYI" meetings recap-only for non-essential people.
 - **Use reactions** (👍 ✅) to acknowledge, which cuts notifications for everyone.
-- Further reading: [Queen's University: Teams etiquette](https://www.queensu.ca/its/microsoft-teams-best-practices) · [City of San Rafael: Teams best practices](https://employees.cityofsanrafael.org/microsoft-teams-best-practices-and-tips/)
+- Further reading: [City of San Rafael: Teams best practices](https://employees.sanrafael.gov/microsoft-teams-best-practices-and-tips/)
 
 ### Meetings
 

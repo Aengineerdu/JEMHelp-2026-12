@@ -2,7 +2,7 @@
 title: Buildings
 description: Help for nonprofits at every stage of a building's life, from defining space needs and hiring designers to maintenance plans and renovations, from a registered architect.
 hub: true
-updated: 2024-06-19
+updated: 2026-12-05
 ---
 
 Nonprofits need advice about buildings at many stages of their life. My experience can help at most of them, because I've served as the architect, as the client (through board service), and as an educator teaching engineers and architects.

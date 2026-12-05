@@ -40,7 +40,8 @@ export default function (eleventyConfig) {
 
   eleventyConfig.addFilter("readableDate", (d) => {
     if (!d) return "";
-    const dt = new Date(d + "T12:00:00Z");
+    // YAML turns 2026-12-05 into a Date; a quoted value stays a string.
+    const dt = d instanceof Date ? d : new Date(String(d).slice(0, 10) + "T12:00:00Z");
     return dt.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
   });
 

@@ -2,7 +2,7 @@
 title: Searching SharePoint
 description: A short cheat sheet of SharePoint search properties and operators, with four worked examples for finding documents and folders.
 order: 3
-updated: 2025-05-25
+updated: 2026-12-05
 ---
 
 Microsoft hides the power of SharePoint search. Like Google, it has many keywords (Microsoft calls them "properties") and operators that narrow what a SharePoint site shows you. Microsoft has a [detailed guide](https://learn.microsoft.com/en-us/windows/win32/lwef/-search-2x-wds-aqsreference) but no condensed cheat sheet, so I made one. It is much shorter than Microsoft's full list, and focuses on searching for and within documents on a site, though the search works more generally.

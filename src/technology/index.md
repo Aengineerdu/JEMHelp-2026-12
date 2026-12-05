@@ -2,7 +2,7 @@
 title: Technology & AI
 description: Guides to free and low-cost software, including AI, for small nonprofit offices, and how I can help you choose and use it.
 hub: true
-updated: 2025-04-05
+updated: 2026-12-05
 ---
 
 I've worked with computers for almost fifty years, starting with mainframes and changing with the industry. I ran an architectural business that was "ahead of the curve" in its use of computers, and integrated computers into my teaching for 30 years. I've been at it long enough to be relatively immune to fads. I focus on what makes sense to the end user, not the latest cool tool.

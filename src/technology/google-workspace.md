@@ -2,6 +2,7 @@
 title: Google Workspace
 description: What Google Workspace includes, and short videos and official guides for using it, managing users, organizing Google Drive and getting good data from Google Forms.
 order: 4
+updated: 2026-12-05
 ---
 
 ## What Google Workspace is
@@ -49,7 +50,7 @@ Most of your documents will live in Google Drive, and it's easy to feel overwhel
 
 Google Forms are excellent, with far more capability than first appears. People can still run into problems, so **always test a form thoroughly** with someone playing the part of the person filling it in.
 
-- [Common problems and how to address them](https://gemini.google.com/share/e1fcdb960593), a shared answer from Google Gemini
+- [Common problems and how to address them](https://share.gemini.google/PBSgCUylLcqQ), a shared answer from Google Gemini
 - **[The beginner's guide to Google Forms 2026](https://youtu.be/AWuykIx0Gk4)** (24:52). Longer, but complete and current: creating forms and reviewing the data collected.
 - **[How to export Google Forms responses to Sheets or Excel](https://youtu.be/jXdhHc-8fT8)** (2:27, 2026). Short, on getting the data out.
 - **[How to collect data in Google Forms](https://youtu.be/UR46Mb4bmSQ)** (2:29, 2026). Seeing collected data and saving it to a Google Sheet.

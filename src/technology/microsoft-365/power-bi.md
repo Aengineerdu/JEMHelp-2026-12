@@ -2,7 +2,7 @@
 title: Power BI and Power Query
 description: What Microsoft's Power Query and Power BI do for consolidating, cleaning and presenting large amounts of data, where to find them, and how to learn them.
 order: 4
-updated: 2025-08-24
+updated: 2026-12-05
 ---
 
 Microsoft's Power BI (PBI) and Power Query (PQ) are data-handling tools. If you have large amounts of data to consolidate, clean and present, consider them.

@@ -2,7 +2,7 @@
 title: AI for Nonprofits
 description: Low-to-moderate effort ways small nonprofits can use AI in fundraising, outreach, programs and administration, plus the major AI tools and how I use them.
 order: 1
-updated: 2026-02-02
+updated: 2026-12-05
 ---
 
 AI tools are:

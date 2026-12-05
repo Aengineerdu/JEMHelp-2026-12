@@ -2,7 +2,7 @@
 title: Software by Organization Size
 description: Which software a small nonprofit needs for fundraising, accounting, programs and daily operations, with recommendations for 1–5, 5–10 and 10–20 staff.
 order: 2
-updated: 2025-12-25
+updated: 2026-12-05
 ---
 
 Most of my clients are small nonprofits, and a question that comes up again and again is which software is "best" for them. That usually leads to how each program works with the others they use.
@@ -34,10 +34,4 @@ These can sometimes be combined, but that usually adds complexity and technical 
 
 ## Recommendations by size
 
-Each link opens the output of my Google Gemini Gem from October 27, 2025. I'm not proficient in all the software it names, but my experience agrees with its recommendations for the ones I know. Each includes a follow-up on how the advice changes if you receive government grants, which makes a significant difference.
-
-| Staff (full-time equivalent) | Recommendation |
-| --- | --- |
-| 1 to 5 | [Gemini recommendation](https://gemini.google.com/share/934a6108cd8e) |
-| 5 to 10 | [Gemini recommendation](https://gemini.google.com/share/9fe0eb1f3cf3) |
-| 10 to 20 | [Gemini recommendation](https://gemini.google.com/share/89ddd6e12889) |
+[Gemini's recommendations for nonprofits of 1 to 5, 5 to 10 and 10 to 20 full-time-equivalent staff](https://share.gemini.google/CQOFIeVK3Ec6) are in one shared answer. I'm not proficient in all the software it names, but my experience agrees with its recommendations for the ones I know. It includes a follow-up on how the advice changes if you receive government grants, which makes a significant difference.

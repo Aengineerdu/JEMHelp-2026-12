@@ -146,6 +146,7 @@ mark.find-hit.current { background: var(--clay); color: #fff; }
 .next-step a:not(.button) { color: #fff; }
 .next-step p { margin: 0; max-width: 46ch; }
 .updated { font-family: var(--sans); font-size: .9rem; color: var(--muted); }
+.home-updated { margin: 1rem 0 1.5rem; }
 
 /* Home page */
 .hero { background: linear-gradient(120deg, var(--navy-tint) 0%, #F7F9FB 50%, var(--clay-tint) 100%); border-bottom: 1px solid var(--line); }
@@ -310,3 +311,6 @@ mark.find-hit.current { background: var(--clay); color: #fff; }
 @media (max-width: 960px) { [data-bg="panels"] .page-body, [data-bg="panels"] .band, [data-bg="panels"] .card, [data-bg="panels"] .quote,
   [data-bg="panels"] .service, [data-bg="panels"] .hero-card, [data-bg="panels"] .toc, [data-bg="panels"] .prose blockquote { background-attachment: scroll; } }
 .look-switch .ls-gap { margin-left: .4rem; }
+
+/* Note under NotebookLM links: Google requires a sign-in to open shared notebooks */
+.signin-note { font-family: var(--sans); font-size: .88rem; color: var(--muted); margin: .5rem 0 0; }

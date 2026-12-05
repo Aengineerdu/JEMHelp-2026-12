@@ -2,7 +2,7 @@
 title: About Jim Mitchell
 description: James E. Mitchell is a registered architect, emeritus professor of architectural engineering at Drexel University and long-time nonprofit board member who volunteers as JEMHelp.
 hub: true
-updated: 2026-09-10
+updated: 2026-12-05
 ---
 
 ## James E. Mitchell (JEM)
