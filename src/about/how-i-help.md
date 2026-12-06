@@ -11,12 +11,12 @@ updated: 2026-12-05
 
 ## Get in touch
 
-| | |
-| --- | --- |
-| **Email** | [Jim@JEMHelp.info](mailto:Jim@JEMHelp.info?subject=Question%20from%20the%20JEMHelp%20website) |
-| **Phone** | [215-703-8582](tel:+12157038582) (Google Voice). I usually return calls the same day. |
-| **LinkedIn** | [linkedin.com/in/jemhelp](https://www.linkedin.com/in/jemhelp/) |
-| **Location** | Philadelphia, PA (Eastern time) |
+<dl class="contact-list">
+  <div><dt>Email</dt><dd><a href="mailto:Jim@JEMHelp.info?subject=Question%20from%20the%20JEMHelp%20website">Jim@JEMHelp.info</a></dd></div>
+  <div><dt>Phone</dt><dd><a href="tel:+12157038582">215-703-8582</a> (Google Voice). I usually return calls the same day.</dd></div>
+  <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jemhelp/" class="ext" target="_blank" rel="noopener">linkedin.com/in/jemhelp</a></dd></div>
+  <div><dt>Location</dt><dd>Philadelphia, PA (Eastern time)</dd></div>
+</dl>
 
 <p class="note">Yes, the email address ends in .info, not .net like this website. It's the Microsoft 365 account I use.</p>
 

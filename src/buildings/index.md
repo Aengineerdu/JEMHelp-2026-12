@@ -22,7 +22,7 @@ Nonprofits need advice about buildings at many stages of their life. My experien
 ## Useful resources
 
 - **[How Buildings Work](/buildings/how-buildings-work/):** my short, non-technical columns on how buildings work.
-- **[Architect](http://en.wikipedia.org/wiki/Architect)** on Wikipedia: a good summary of what architects do, with many links.
+- **[Architect](https://en.wikipedia.org/wiki/Architect)** on Wikipedia: a good summary of what architects do, with many links.
 - **[Finding an architect](https://www.google.com/search?q=architect+finder+aia):** the American Institute of Architects no longer has a national searchable directory, so search for a local one.
 - **[RMI (Rocky Mountain Institute)](https://rmi.org/):** one of the clearest, most positive organizations working on energy use in buildings and across the economy.
 

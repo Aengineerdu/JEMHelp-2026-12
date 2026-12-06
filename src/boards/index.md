@@ -1,7 +1,6 @@
 ---
 title: Small Nonprofit Boards
 description: An AI mentor, built in Google NotebookLM from more than 150 sources, on how small nonprofits and their boards should work as they grow from founding to 15–20 staff.
-hub: true
 updated: 2026-12-05
 ---
 

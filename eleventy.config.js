@@ -45,6 +45,12 @@ export default function (eleventyConfig) {
     return dt.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
   });
 
+  eleventyConfig.addFilter("isoDate", (d) => {
+    if (!d) return "";
+    const dt = d instanceof Date ? d : new Date(String(d).slice(0, 10) + "T12:00:00Z");
+    return dt.toISOString().slice(0, 10);
+  });
+
   // Pages in a section, in menu order.
   eleventyConfig.addFilter("inSection", (pages, section) =>
     pages.filter((p) => p.data.section === section && !p.data.hub && !p.data.hidden && !p.data.sub)

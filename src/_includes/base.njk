@@ -58,7 +58,8 @@
 {{ content | safe }}
   {%- if updated %}<div class="wrap"><p class="updated home-updated" data-pagefind-ignore>Last updated {{ updated | readableDate }}</p></div>{% endif %}
 {%- else %}
-  <div class="wrap page-grid{% if toc != false and (content | toc | length) > 4 %} has-toc{% endif %}">
+  {%- set items = content | toc %}
+  <div class="wrap page-grid{% if toc != false and items.length > 4 %} has-toc{% endif %}">
     <article class="page-body" data-pagefind-body>
       <header class="page-head">
       {%- if section and sections[section] and not hub %}
@@ -75,6 +76,14 @@
         <button type="button" class="find-prev" aria-label="Previous match">↑</button>
         <button type="button" class="find-next" aria-label="Next match">↓</button>
       </div>
+      {%- endif %}
+      {%- if toc != false and items.length > 4 %}
+      <details class="toc-mobile" data-pagefind-ignore>
+        <summary>On this page ({{ items.length }} sections)</summary>
+        <ol>
+        {%- for it in items %}<li><a href="#{{ it.id }}">{{ it.text | safe }}</a></li>{% endfor %}
+        </ol>
+      </details>
       {%- endif %}
       <div class="prose">
 {{ content | safe }}
@@ -94,7 +103,6 @@
       {%- endif %}
       {%- if updated %}<p class="updated" data-pagefind-ignore>Last updated {{ updated | readableDate }}</p>{% endif %}
     </article>
-    {%- set items = content | toc %}
     {%- if toc != false and items.length > 4 %}
     <nav class="toc" aria-label="On this page" data-pagefind-ignore>
       <p class="toc-title">On this page</p>
@@ -114,7 +122,7 @@
       <p>{{ site.tagline }}. Independent volunteer consulting by James E. Mitchell, Philadelphia.</p>
     </div>
     <div>
-      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br>{{ site.phone }}<br><a href="{{ site.linkedin }}">LinkedIn</a></p>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a><br><a href="tel:+1{{ site.phone | replace('-', '') }}">{{ site.phone }}</a><br><a href="{{ site.linkedin }}">LinkedIn</a></p>
     </div>
     <div>
       <ul class="footer-links">

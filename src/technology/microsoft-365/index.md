@@ -22,7 +22,7 @@ What follows may sound like Microsoft PR, but I'm speaking from experience. Goog
 
 These are the apps for writing, calculating, presenting and sharing with others. Once you're comfortable working online, you'll probably prefer it, because you can collaborate with colleagues inside or outside your organization at the same time.
 
-- Microsoft requires everyone who collaborates to have a Microsoft account. It doesn't need to be with your organization, and they can [sign up for free](https://account.microsoft.com/account?lang=en-us).
+- Microsoft requires everyone who collaborates to have a Microsoft account. It doesn't need to be with your organization, and they can [sign up for free](https://account.microsoft.com/).
 - The desktop versions still have more features, but many people won't miss them.
 - Like most companies, Microsoft is adding AI to everything. I was skeptical about its early benefits, but I believe its importance will keep growing.
 
