@@ -5,7 +5,7 @@ order: 1
 updated: 2026-12-05
 ---
 
-These 500-word columns on *How Buildings Work* were written for *The Philadelphian Voice*, the quarterly newsletter of The Philadelphian, a large 20-story condominium in Philadelphia. Each explains one part of a building's engineering to non-technical residents. Most apply to many buildings.
+These short columns on *How Buildings Work* were written for *The Philadelphian Voice*, the quarterly newsletter of The Philadelphian, a large 20-story condominium in Philadelphia. Each explains one part of a building's engineering to non-technical residents. Most apply to many buildings.
 
 | Issue | Column |
 | --- | --- |
