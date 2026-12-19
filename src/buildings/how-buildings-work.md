@@ -9,7 +9,7 @@ These short columns on *How Buildings Work* were written for *The Philadelphian 
 
 | Issue | Column |
 | --- | --- |
-| 2026-06 | [Who Let The Wind In: Building Pressure Relationships](https://drive.google.com/file/d/1JzUyoZjSdbjEw1hMTO_qubnAGSwCFniU/view?usp=sharing) |
+| 2026-12 | [Who Let The Wind In: Building Pressure Relationships](https://drive.google.com/file/d/1JzUyoZjSdbjEw1hMTO_qubnAGSwCFniU/view?usp=sharing) |
 | 2026-09 | [Dust: Where it comes from, what's in it, and why you're not to blame](https://drive.google.com/file/d/1yVqDO8o7FQ_sA0SyAO91c_4jBdLN-JhV/view?usp=sharing) |
 | 2026-06 | [Cover-Up: The Story Behind the Paint on Your Walls](https://drive.google.com/file/d/1_18OTuyh1i9Ljz0IRNbFI5RvwjiJ3qTC/view?usp=sharing) |
 | 2026-06 | [New Elevators Are Coming, But Not Quickly](https://drive.google.com/file/d/1vdweR2C2mtjhiUFd8-IwYATbhjMwNG_e/view?usp=sharing) |
