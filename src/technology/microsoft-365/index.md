@@ -4,12 +4,16 @@ description: What Microsoft 365 is, where files belong in OneDrive, Teams and Sh
 order: 3
 parent: false
 sub: false
-updated: 2026-12-05
+updated: 2026-12-20
 ---
 
 <div class="callout">
 <p><strong>Guides in this section</strong></p>
 <p><a href="/technology/microsoft-365/teams/">Microsoft Teams</a> · <a href="/technology/microsoft-365/excel/">Excel: learning and data handling</a> · <a href="/technology/microsoft-365/sharepoint-search/">Searching SharePoint</a> · <a href="/technology/microsoft-365/power-bi/">Power BI and Power Query</a></p>
+</div>
+
+<div class="callout clay">
+<p><strong>Choosing or setting up a platform?</strong> My interactive <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
 </div>
 
 ## What Microsoft 365 is
