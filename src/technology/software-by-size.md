@@ -2,8 +2,12 @@
 title: Software by Organization Size
 description: Which software a small nonprofit needs for fundraising, accounting, programs and daily operations, with recommendations for 1–5, 5–10 and 10–20 staff.
 order: 2
-updated: 2026-12-05
+updated: 2026-12-20
 ---
+
+<div class="callout clay">
+<p><strong>Choosing an office platform?</strong> My interactive <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
+</div>
 
 Most of my clients are small nonprofits, and a question that comes up again and again is which software is "best" for them. That usually leads to how each program works with the others they use.
 

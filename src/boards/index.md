@@ -12,6 +12,8 @@ updated: 2026-12-20
 
 <p class="note"><strong>Drafting an AI policy?</strong> My <a href="/technology/ai-guide-for-small-nonprofits/">AI Guide for Small Nonprofits</a> includes a starter AI policy template, and it can help you prepare a board briefing on AI.</p>
 
+<p class="note"><strong>New board chair?</strong> My <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> includes a sample set of questions to ask your executive director about how your IT is set up, and what the board's role should be.</p>
+
 ## Why I built it
 
 I've served on several small nonprofit boards, as a member and in several cases as president. That service taught me that I had started out naive about how small nonprofits actually work, and how the board relates to the organization, especially as it grows.

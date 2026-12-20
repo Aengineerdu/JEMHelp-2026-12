@@ -2,8 +2,12 @@
 title: Google Workspace
 description: What Google Workspace includes, and short videos and official guides for using it, managing users, organizing Google Drive and getting good data from Google Forms.
 order: 4
-updated: 2026-12-05
+updated: 2026-12-20
 ---
+
+<div class="callout clay">
+<p><strong>Choosing or setting up a platform?</strong> My interactive <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
+</div>
 
 ## What Google Workspace is
 

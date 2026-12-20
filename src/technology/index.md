@@ -34,11 +34,12 @@ Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advanta
 
 ## JEMHelp AI assistants
 
-Three free AI notebooks, each built from sources I selected. Each needs a free Google account.
+Four free AI notebooks, each built from sources I selected. Each needs a free Google account.
 
 <div class="card-grid">
   <a class="card" href="{{ site.notebook }}" target="_blank" rel="noopener"><span class="card-title">Ask about this site ↗</span><span class="card-text">Quick questions about buildings, computers or board operations, answered from everything on this site.</span></a>
   <a class="card" href="/technology/ai-guide-for-small-nonprofits/"><span class="card-title">AI Guide for Small Nonprofits</span><span class="card-text">Choosing and using AI safely at a nonprofit with 40 or fewer staff. Interactive, with a starter AI policy and worked examples.</span></a>
+  <a class="card" href="/technology/cloud-workspace-guide/"><span class="card-title">Cloud Workspace Guide</span><span class="card-text">Choosing, setting up or fixing Google Workspace or Microsoft 365 at a small nonprofit, with board checklists and setup advice. Interactive.</span></a>
   <a class="card" href="/boards/"><span class="card-title">Small Nonprofit Advice</span><span class="card-text">A board mentor built from more than 150 sources on how small nonprofits grow, from founding to 15 to 20 staff.</span></a>
 </div>
 

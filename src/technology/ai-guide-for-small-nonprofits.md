@@ -33,4 +33,5 @@ It is interactive: you have a conversation with it, rather than reading it like 
 ## Other JEMHelp AI notebooks
 
 - [The JEMHelp notebook]({{ site.notebook }}) answers quick questions about anything on this site.
+- [Cloud Workspace Guide](/technology/cloud-workspace-guide/) helps you choose and set up Google Workspace or Microsoft 365.
 - [Small Nonprofit Advice](/boards/) is a mentor on how small nonprofits and their boards grow.
