@@ -2,7 +2,7 @@
 title: Technology & AI
 description: Guides to free and low-cost software, including AI, for small nonprofit offices, and how I can help you choose and use it.
 hub: true
-updated: 2026-12-05
+updated: 2026-12-20
 ---
 
 I've worked with computers for almost fifty years, starting with mainframes and changing with the industry. I ran an architectural business that was "ahead of the curve" in its use of computers, and integrated computers into my teaching for 30 years. I've been at it long enough to be relatively immune to fads. I focus on what makes sense to the end user, not the latest cool tool.
@@ -31,5 +31,15 @@ What I bring to a nonprofit is the ability to listen, understand what's importan
 ### Low-cost and free technology
 
 Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advantage of its bargains on software and hardware.
+
+## JEMHelp AI assistants
+
+Three free AI notebooks, each built from sources I selected. Each needs a free Google account.
+
+<div class="card-grid">
+  <a class="card" href="{{ site.notebook }}" target="_blank" rel="noopener"><span class="card-title">Ask about this site ↗</span><span class="card-text">Quick questions about buildings, computers or board operations, answered from everything on this site.</span></a>
+  <a class="card" href="/technology/ai-guide-for-small-nonprofits/"><span class="card-title">AI Guide for Small Nonprofits</span><span class="card-text">Choosing and using AI safely at a nonprofit with 40 or fewer staff. Interactive, with a starter AI policy and worked examples.</span></a>
+  <a class="card" href="/boards/"><span class="card-title">Small Nonprofit Advice</span><span class="card-text">A board mentor built from more than 150 sources on how small nonprofits grow, from founding to 15 to 20 staff.</span></a>
+</div>
 
 ## The guides

@@ -1,7 +1,7 @@
 ---
 title: Small Nonprofit Boards
 description: An AI mentor, built in Google NotebookLM from more than 150 sources, on how small nonprofits and their boards should work as they grow from founding to 15–20 staff.
-updated: 2026-12-05
+updated: 2026-12-20
 ---
 
 <div class="callout">
@@ -9,6 +9,8 @@ updated: 2026-12-05
 <p><a class="button" href="{{ site.boardNotebook }}" target="_blank" rel="noopener">Open Small Nonprofit Advice ↗</a></p>
 <p class="signin-note">Free. Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
 </div>
+
+<p class="note"><strong>Drafting an AI policy?</strong> My <a href="/technology/ai-guide-for-small-nonprofits/">AI Guide for Small Nonprofits</a> includes a starter AI policy template, and it can help you prepare a board briefing on AI.</p>
 
 ## Why I built it
 
