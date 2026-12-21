@@ -2,7 +2,7 @@
 title: Google Workspace
 description: What Google Workspace includes, and short videos and official guides for using it, managing users, organizing Google Drive and getting good data from Google Forms.
 order: 4
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 <div class="callout clay">
@@ -23,7 +23,7 @@ Google Workspace is a large, coordinated set of apps that let organizations, inc
 | Presentations | [Google Slides](https://docs.google.com/presentation/u/0/) |
 | Calendar | [Google Calendar](https://calendar.google.com/) |
 | Document storage | [Google Drive](https://drive.google.com/drive/home) |
-| Your trusted documents, reliably searched and analyzed | [NotebookLM](https://notebooklm.google.com/) |
+| Your trusted documents, reliably searched and analyzed | [Gemini Notebook](https://notebook.google.com/) (formerly NotebookLM) |
 | Video: watch others' and show your own | [YouTube](https://www.youtube.com/) |
 | Maps and photos | [Google Maps](https://maps.google.com/), [Google Photos](https://photos.google.com/) |
 | Forms and surveys | [Google Forms](https://docs.google.com/forms/u/0/) |

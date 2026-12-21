@@ -1,6 +1,6 @@
 ---
 title: "AI for Nonprofits: My Guide and Picks"
-cardTag: Article · 4-min read
+cardTag: Article · 5-min read
 description: My take on low-to-moderate effort ways small nonprofits can use AI in fundraising, outreach, programs and administration, plus the major AI tools and how I use them.
 order: 1
 updated: 2026-12-21
@@ -16,7 +16,7 @@ AI tools are:
 - **Changing weekly**
 - **Wonderful.** I use them several times a day.
 - **Risky.** They sometimes make errors.
-- **A privacy risk.** Your data goes to third parties known for privacy violations.
+- **A privacy risk.** Your data goes to third parties known for privacy violations. Paid business and nonprofit plans generally don't train AI on your data by default; free personal accounts may.
 
 ## Uses by area
 
@@ -27,7 +27,7 @@ AI may be built into a vendor's tool (in email, for example), or you may use a g
 | Area | Low effort | Moderate effort |
 | --- | --- | --- |
 | **Fundraising and donor development** | *Drafting grant proposals:* rapid first drafts of complex grant narratives from program notes | *Personalized appeals:* personal outreach ("Hi [Name], thanks for your gift to [Project]") for hundreds of donors |
-| **Marketing and community outreach** | *Automated translation:* outreach materials quickly made accessible to non-English speakers. *Multimodal content:* social posts, images and newsletter snippets from one blog post or draft | *Ad management:* AI tools that make the most of a Google Ad Grant to reach the people you serve |
+| **Marketing and community outreach** | *Automated translation:* outreach materials quickly made accessible to non-English speakers. *Multimodal content:* social posts, images and newsletter snippets from one blog post or draft | *Ad management:* AI tools that make the most of a Google Ad Grant to reach the people you serve. Check whether Google's AI Max has been switched on in your Ad Grant account: its broader matching can lower the click-through rate the grant requires. |
 | **Program operations and impact tracking** | *Case-note summaries:* raw notes or voice recordings turned into structured case files (HIPAA and SOC 2 compliant AIs exist). *Meeting transcription:* minutes with action items from online meetings | *Program information chatbot:* 24/7 answers to basic questions on hours, location and eligibility. The information must be kept current. |
 | **Administration and governance** | *Meeting assistants:* recording, transcribing and pulling out action items from board and staff meetings; weigh privacy and security. *Policy drafting:* HR handbooks, safety protocols and other policies, based on state or federal standards | *Email management:* AI sorting of "info@" inboxes to catch urgent needs, usually through a vendor |
 
@@ -35,39 +35,57 @@ AI may be built into a vendor's tool (in email, for example), or you may use a g
 
 ## The major AI tools
 
-- **Google:** [Gemini](https://gemini.google.com/app), with many options; [NotebookLM](https://notebooklm.google.com/), for low-error work with sources you choose; and many others (see [Google AI products](https://ai.google/products/)).
+- **Google:** [Gemini](https://gemini.google.com/app), with many options; [Gemini Notebook](https://notebook.google.com/) (formerly NotebookLM), for low-error work with sources you choose, also available inside the Gemini app; and many others (see [Google AI products](https://ai.google/products/)).
 - **OpenAI:** [ChatGPT](https://chatgpt.com/), with many options; others are listed under [OpenAI products](https://openai.com/news/product-releases/).
 - **Anthropic:** [Claude](https://claude.ai/new), with many options; see [Anthropic's home page](https://www.anthropic.com/).
-- **Microsoft:** [Copilot](https://copilot.microsoft.com), built into many Microsoft 365 tools. It often uses AI models from other vendors.
+- **Microsoft:** [Copilot](https://copilot.microsoft.com), built into many Microsoft 365 tools. You can choose AI models from OpenAI and Anthropic (Claude) inside it. Everyday features come with a per-user license; heavier agent work is billed by usage.
 - **Open-source and non-US tools:** there are many other good ones. We are in a full software race.
+
+### Nonprofit pricing (as of December 2026)
+
+Most major vendors discount their business plans for nonprofits. Prices change often, so check the vendor's page before you buy.
+
+| Vendor | Nonprofit offer | Price |
+| --- | --- | --- |
+| Google | The [Gemini app is included](https://support.google.com/nonprofits/answer/15873832) in Google Workspace for Nonprofits; advanced Workspace editions are up to 75% off | Free base edition |
+| Anthropic | [Claude for Nonprofits](https://claude.com/nonprofits) Team plan (2 to 150 seats), with connectors to tools such as Salesforce, Blackbaud and Candid | $8 per user per month |
+| OpenAI | [ChatGPT Business](https://help.openai.com/articles/9359041-openai-for-nonprofits) at a nonprofit rate; Enterprise up to 75% off | $8 per user per month, billed annually ($10 monthly) |
+| Microsoft | [Copilot for nonprofits](https://www.microsoft.com/nonprofits/empower-your-nonprofit-with-AI) | Check Microsoft's current nonprofit offers |
 
 ## How I use AI
 
 ### What I am
 
-- **A regular AI user.** I use it for topic research (usually Gemini "Thinking" or Deep Research), help with coding problems in programs such as Power BI and Excel Power Query, general questions, drafting policies and summarizing documents.
-- **A teacher.** I have taught AI courses for everyday users to groups of seniors several times.
+- **A regular AI user.** I use it for topic research (mostly Claude Projects, plus Gemini Deep Research), help with coding problems in programs such as Power BI and Excel Power Query, general questions, drafting policies and summarizing documents.
+- **A teacher.** I have taught AI courses for everyday users to groups of seniors several times, most recently in October 2026.
 - **A follower of AI research.** I follow several AI blogs and news sources.
 
 ### What I am not
 
-- An AI developer, except through "build" tools such as Google AI Studio and Antigravity.
+- An AI developer, except through "build" tools such as Google AI Studio, Antigravity and Claude Code, which I use to build and update this website.
 
 ### My favorites
 
 These are my opinions, formed after subscribing to and using Google, Anthropic and Microsoft products. They are not exhaustive, but they may help.
 
-- **Overall, I'm most impressed by Google's products,** for several reasons. I use:
-    - NotebookLM to analyze documents such as contracts and literary works
+I now split my work between Google and Anthropic.
+
+- **Google:** I use:
+    - Antigravity to build simulations and other projects
+    - Gemini Notebook to analyze documents such as contracts and literary works; it can now also run code for data analysis
+    - Gemini for quick questions
     - Gemini Canvas to prepare complex documents
     - AI Studio for more complex projects
     - Gemini image creation for logos, poster ideas and fun
     - Gemini Gems to research subjects for a particular audience and style, especially complex coding issues (as a non-coder)
-- **Anthropic:** I use Claude as a cross-check on Gemini for critical items. I also find its conversational writing more pleasing.
+- **Anthropic:** I use Claude for most of my research, mainly because its Projects feature keeps each subject's files, instructions and history together. I also use it for writing, whose conversational style I find more pleasing, and as a cross-check on Gemini for critical items. Claude also builds and updates this website from my content and direction.
 - **Microsoft:** Copilot is useful for learning how to do things in Microsoft's many products. It's very fast, which I sometimes appreciate.
+
+**How this site is made:** I write and direct the content; Claude turns it into web pages and publishes updates after my review.
 
 ## Learn more about AI
 
-- [My introductory AI course](https://sites.google.com/jemhelp.net/poa-ai-course-v2/) for residents of The Philadelphian condominium, December 2025, with several exercises
-- [My list of AI resources](https://principled-slime-fd2.notion.site/2672b4cee62480f6a05ce3437c29c4f6?v=2672b4cee62480a4967b000c52864af9&source=copy_link), kept in Notion (November 2025)
+- [My introductory AI course](https://sites.google.com/jemhelp.net/poa-ai-course-v2/) for residents of The Philadelphian condominium, first taught December 2025 and most recently October 2026, with several exercises
+- [My list of AI resources](https://principled-slime-fd2.notion.site/2672b4cee62480f6a05ce3437c29c4f6?v=2672b4cee62480a4967b000c52864af9&source=copy_link), kept in Notion and updated regularly
+- [Ask the AI Guide](/technology/ai-guide-for-small-nonprofits/), my interactive notebook for small nonprofits
 - [AI-built simulations](/faculty/ai-built-simulations/) I've made with Google Antigravity

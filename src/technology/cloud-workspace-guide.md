@@ -1,6 +1,6 @@
 ---
 title: "Ask the Cloud Workspace Guide: Interactive Notebook"
-cardTag: Interactive · opens in Gemini ↗ · Google sign-in
+cardTag: Interactive · opens in Gemini Notebook ↗ · Google sign-in
 description: Type your questions into a Gemini notebook that helps executive directors and boards choose, set up and fix Google Workspace or Microsoft 365 at a nonprofit with fewer than 40 people and at most part-time IT help.
 order: 4.5
 updated: 2026-12-21
