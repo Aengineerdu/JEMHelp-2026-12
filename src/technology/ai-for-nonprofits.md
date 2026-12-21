@@ -88,4 +88,5 @@ I now split my work between Google and Anthropic.
 - [My introductory AI course](https://sites.google.com/jemhelp.net/poa-ai-course-v2/) for residents of The Philadelphian condominium, first taught December 2025 and most recently October 2026, with several exercises
 - [My list of AI resources](https://principled-slime-fd2.notion.site/2672b4cee62480f6a05ce3437c29c4f6?v=2672b4cee62480a4967b000c52864af9&source=copy_link), kept in Notion and updated regularly
 - [Ask the AI Guide](/technology/ai-guide-for-small-nonprofits/), my interactive notebook for small nonprofits
+- [AI Tools and Use]({{ site.aiToolsSite }}), my companion site for comparing AI tools by category
 - [AI-built simulations](/faculty/ai-built-simulations/) I've made with Google Antigravity

@@ -44,8 +44,12 @@
       <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
       <ul id="nav-list">
       {%- for item in nav %}
+        {%- if item.external %}
+        <li class="nav-companion"><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.label }} <span aria-hidden="true">↗</span><span class="visually-hidden"> (separate site, opens in a new tab)</span></a></li>
+        {%- else %}
         {%- set current = (page.url == item.url) or (item.url != "/" and page.url.startsWith(item.url)) %}
         <li data-section="{{ (item.url | replace('/', '')) or 'home' }}"><a href="{{ item.url }}"{% if current %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {%- endif %}
       {%- endfor %}
         <li class="nav-cta"><a href="/about/how-i-help/">Ask Jim</a></li>
       </ul>

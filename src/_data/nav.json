@@ -4,5 +4,6 @@
   { "label": "Buildings", "url": "/buildings/" },
   { "label": "Nonprofit Boards", "url": "/boards/" },
   { "label": "Faculty & Courses", "url": "/faculty/" },
-  { "label": "About", "url": "/about/" }
+  { "label": "About", "url": "/about/" },
+  { "label": "AI Tools and Use", "url": "https://aengineerdu.github.io/AI-Tools-Survey/", "external": true }
 ]

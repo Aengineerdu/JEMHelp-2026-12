@@ -32,15 +32,30 @@ What I bring to a nonprofit is the ability to listen, understand what's importan
 
 Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advantage of its bargains on software and hardware.
 
+## Which AI resource should I use?
+
+| If you want to... | Use | What it is |
+| --- | --- | --- |
+| Get my opinions and ideas for using AI at a nonprofit | [AI for Nonprofits: My Guide and Picks](/technology/ai-for-nonprofits/) | A short article on this site |
+| Get advice fitted to your nonprofit, or a starter AI policy | [Ask the AI Guide](/technology/ai-guide-for-small-nonprofits/) | An interactive notebook for nonprofits with 40 or fewer staff |
+| Look up and compare AI tools by category, or learn habits for using any of them well | [AI Tools and Use]({{ site.aiToolsSite }}) | My separate companion site, for anyone, with its own notebook |
+
+<div class="callout companion">
+<p class="kicker">Companion site</p>
+<p><strong>AI Tools and Use:</strong> a practical guide to choosing AI tools and using them responsibly. It covers eight habits for good results, a list of 65 tools by category (as of December 2026), professional ethics, and a free Gemini Notebook you can ask questions. First built for Drexel civil, architectural and environmental engineering students; most of it is useful to anyone, including small nonprofits.</p>
+<p><a class="button" href="{{ site.aiToolsSite }}" target="_blank" rel="noopener">Visit AI Tools and Use ↗</a></p>
+</div>
+
 ## JEMHelp AI assistants
 
-Four free AI notebooks, each built from sources I selected. You type questions and they answer from those sources. Each opens in a new tab in Google Gemini Notebook, and Google asks you to sign in with any free Google account (Gmail or other).
+Five free AI notebooks, each built from sources I selected. You type questions and they answer from those sources. They all run in Google Gemini Notebook and open in a new tab, and Google asks you to sign in with any free Google account (Gmail or other). The fifth belongs to my companion site, so its card opens a page there that explains the notebook first.
 
 <div class="card-grid">
   <a class="card" href="{{ site.notebook }}" target="_blank" rel="noopener"><span class="card-title">Ask about This Site ↗</span><span class="card-text">Type quick questions about buildings, computers or board operations, answered from everything on this site.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
   <a class="card" href="/technology/ai-guide-for-small-nonprofits/"><span class="card-title">Ask the AI Guide</span><span class="card-text">Type your questions about choosing and using AI safely at a nonprofit with 40 or fewer staff. Includes a starter AI policy and worked examples.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
   <a class="card" href="/technology/cloud-workspace-guide/"><span class="card-title">Ask the Cloud Workspace Guide</span><span class="card-text">Type your questions about choosing, setting up or fixing Google Workspace or Microsoft 365 at a small nonprofit, with board checklists and setup advice.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
   <a class="card" href="/boards/"><span class="card-title">Ask the Board Mentor</span><span class="card-text">Small Nonprofit Advice, built from more than 150 sources on how small nonprofits grow, from founding to 15 to 20 staff.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
+  <a class="card companion" href="{{ site.aiToolsSite }}notebook/" target="_blank" rel="noopener"><span class="card-title">AI Tools and Use ↗</span><span class="card-text">Type your questions about which AI tools fit a task and how to use them responsibly. For students, professionals and nonprofits.</span><span class="card-tag">Companion site ↗ · interactive Gemini Notebook · Google sign-in</span></a>
 </div>
 
 ## The guides

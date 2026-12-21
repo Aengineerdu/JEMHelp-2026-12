@@ -325,3 +325,23 @@ mark.find-hit.current { background: var(--clay); color: #fff; }
 
 /* Note under Gemini Notebook links: Google requires a sign-in to open shared notebooks */
 .signin-note { font-family: var(--sans); font-size: .88rem; color: var(--muted); margin: .5rem 0 0; }
+
+/* Companion site (AI Tools and Use): a separate site, so its links get a divider in the menu and a teal accent elsewhere */
+:root { --companion: #0F6F6D; --companion-tint: #E3F1F0; }
+.site-nav .nav-companion { border-left: 1px solid rgba(255, 255, 255, .4); margin-left: .35rem; padding-left: .35rem; }
+.callout.companion { background: var(--companion-tint); border-top: 4px solid var(--companion); }
+.callout.companion .button { margin-top: .5rem; }
+.callout.companion .kicker { color: var(--companion); }
+.callout.companion .button { background: var(--companion); border-color: var(--companion); }
+.callout.companion .button:hover { background: #0A4F4E; border-color: #0A4F4E; }
+.card-grid .card.companion { border-top-color: var(--companion); }
+.card.companion .card-tag { color: var(--companion); }
+@media (max-width: 720px) {
+  .site-nav .nav-companion { border-left: 0; border-top: 1px solid rgba(255, 255, 255, .4); margin: .35rem 0 0; padding: .35rem 0 0; }
+}
+/* Small tablets: tighten the menu so all items stay on one row where they can */
+@media (min-width: 721px) and (max-width: 1010px) {
+  .site-nav ul { gap: .1rem; }
+  .site-nav li a { padding: .8rem .5rem; font-size: .96rem; }
+  .site-nav .nav-cta a { padding: .45rem .7rem; }
+}
