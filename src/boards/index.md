@@ -6,13 +6,13 @@ updated: 2026-12-20
 
 <div class="callout">
 <p><strong>Small Nonprofit Advice</strong> is my NotebookLM notebook of best practices for each stage of growth, from founding to 15 to 20 full-time staff. It draws on more than 150 sources found through "Deep Research."</p>
-<p><a class="button" href="{{ site.boardNotebook }}" target="_blank" rel="noopener">Open Small Nonprofit Advice ↗</a></p>
+<p><a class="button" href="{{ site.boardNotebook }}" target="_blank" rel="noopener">Ask the Board Mentor in NotebookLM ↗</a></p>
 <p class="signin-note">Free. Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
 </div>
 
-<p class="note"><strong>Drafting an AI policy?</strong> My <a href="/technology/ai-guide-for-small-nonprofits/">AI Guide for Small Nonprofits</a> includes a starter AI policy template, and it can help you prepare a board briefing on AI.</p>
+<p class="note"><strong>Drafting an AI policy?</strong> My interactive notebook, <a href="/technology/ai-guide-for-small-nonprofits/">Ask the AI Guide</a>, includes a starter AI policy template, and it can help you prepare a board briefing on AI.</p>
 
-<p class="note"><strong>New board chair?</strong> My <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> includes a sample set of questions to ask your executive director about how your IT is set up, and what the board's role should be.</p>
+<p class="note"><strong>New board chair?</strong> My interactive notebook, <a href="/technology/cloud-workspace-guide/">Ask the Cloud Workspace Guide</a>, includes a sample set of questions to ask your executive director about how your IT is set up, and what the board's role should be.</p>
 
 ## Why I built it
 

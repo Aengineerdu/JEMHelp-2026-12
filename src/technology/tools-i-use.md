@@ -20,7 +20,7 @@ I've built skills in specific software that may be useful beyond Microsoft 365.
     - A record of board meeting policies and authorizations
 - **[Microsoft Project](https://www.microsoft.com/en-us/microsoft-365/project/project-management-software):** an excellent professional project-management tool, but too complex for my staff.
 - **[Evernote](https://evernote.com):** a free-form place to collect and find information, especially web pages. Since 2024 its new owners have made dramatic improvements, including AI search.
-- **AI search:** since late 2024 the research abilities of the major AI tools have become extraordinary. I use Google Gemini, Perplexity and Microsoft Copilot several times a day. See [AI for Nonprofits](/technology/ai-for-nonprofits/).
+- **AI search:** since late 2024 the research abilities of the major AI tools have become extraordinary. I use Google Gemini, Perplexity and Microsoft Copilot several times a day. See [AI for Nonprofits: My Guide and Picks](/technology/ai-for-nonprofits/).
 
 ## Buildings
 

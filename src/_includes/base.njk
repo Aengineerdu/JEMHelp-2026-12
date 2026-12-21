@@ -91,7 +91,7 @@
       {%- if hub %}
       <div class="card-grid" data-pagefind-ignore>
       {%- for p in collections.all | inSection(section) %}
-        <a class="card" href="{{ p.url }}"><span class="card-title">{{ p.data.title }}</span><span class="card-text">{{ p.data.description }}</span></a>
+        <a class="card" href="{{ p.url }}"><span class="card-title">{{ p.data.title }}</span><span class="card-text">{{ p.data.description }}</span>{% if p.data.cardTag %}<span class="card-tag">{{ p.data.cardTag }}</span>{% endif %}</a>
       {%- endfor %}
       </div>
       {%- endif %}

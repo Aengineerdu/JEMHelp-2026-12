@@ -6,7 +6,7 @@ updated: 2026-12-20
 ---
 
 <div class="callout clay">
-<p><strong>Choosing or setting up a platform?</strong> My interactive <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
+<p><strong>Choosing or setting up a platform?</strong> My interactive notebook, <a href="/technology/cloud-workspace-guide/">Ask the Cloud Workspace Guide</a>, helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
 </div>
 
 ## What Google Workspace is

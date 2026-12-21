@@ -18,4 +18,4 @@ A 90-minute, hands-on session on participants' own phones: contacts and calling,
 ## Learn on your own
 
 - [Learning Computers and Programs](/technology/learning-computers/): free tutorials for beginners of all ages
-- [AI for Nonprofits](/technology/ai-for-nonprofits/): the major AI tools and how I use them
+- [AI for Nonprofits: My Guide and Picks](/technology/ai-for-nonprofits/): the major AI tools and how I use them

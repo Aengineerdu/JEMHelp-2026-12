@@ -1,14 +1,16 @@
 ---
-title: AI Guide for Small Nonprofits
-description: An interactive AI notebook on choosing and using AI safely at a nonprofit with 40 or fewer staff and no IT department. Includes a starter AI policy and worked examples.
+title: "Ask the AI Guide: Interactive Notebook"
+cardTag: Interactive · opens in Gemini ↗ · Google sign-in
+description: Type your questions into a Gemini notebook about choosing and using AI safely at a nonprofit with 40 or fewer staff and no IT department. Includes a starter AI policy and worked examples.
 order: 1.5
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 <div class="callout">
-<p><strong>AI for Nonprofits 2027</strong> is my interactive Gemini Notebook on choosing and using AI at a nonprofit with 40 or fewer staff and no IT department.</p>
-<p><a class="button" href="{{ site.aiGuideNotebook }}" target="_blank" rel="noopener">Open the AI Guide for Small Nonprofits ↗</a></p>
-<p class="signin-note">Free. Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
+<p><strong>Ask the AI Guide</strong> is my interactive Gemini Notebook on choosing and using AI at a nonprofit with 40 or fewer staff and no IT department. In Gemini it is titled <em>AI for Nonprofits 2027</em>.</p>
+<p>Looking for my written overview instead? Read <a href="/technology/ai-for-nonprofits/">AI for Nonprofits: My Guide and Picks</a>.</p>
+<p><a class="button" href="{{ site.aiGuideNotebook }}" target="_blank" rel="noopener">Ask the AI Guide in Gemini ↗</a></p>
+<p class="signin-note">Opens in Gemini, in a new tab. Free, but Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
 </div>
 
 This guide covers which AI tools to consider, what they cost with nonprofit discounts, how to protect client and donor data, and how to start small. I built it for executive directors, board members, staff leads and volunteer advisors.
@@ -32,6 +34,6 @@ It is interactive: you have a conversation with it, rather than reading it like 
 
 ## Other JEMHelp AI notebooks
 
-- [The JEMHelp notebook]({{ site.notebook }}) answers quick questions about anything on this site.
-- [Cloud Workspace Guide](/technology/cloud-workspace-guide/) helps you choose and set up Google Workspace or Microsoft 365.
-- [Small Nonprofit Advice](/boards/) is a mentor on how small nonprofits and their boards grow.
+- [Ask about this site ↗]({{ site.notebook }}) answers quick questions about anything on this site.
+- [Ask the Cloud Workspace Guide](/technology/cloud-workspace-guide/) helps you choose and set up Google Workspace or Microsoft 365.
+- [Ask the Board Mentor](/boards/) (Small Nonprofit Advice) is a mentor on how small nonprofits and their boards grow.

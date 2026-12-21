@@ -2,7 +2,7 @@
 title: Technology & AI
 description: Guides to free and low-cost software, including AI, for small nonprofit offices, and how I can help you choose and use it.
 hub: true
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 I've worked with computers for almost fifty years, starting with mainframes and changing with the industry. I ran an architectural business that was "ahead of the curve" in its use of computers, and integrated computers into my teaching for 30 years. I've been at it long enough to be relatively immune to fads. I focus on what makes sense to the end user, not the latest cool tool.
@@ -34,13 +34,13 @@ Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advanta
 
 ## JEMHelp AI assistants
 
-Four free AI notebooks, each built from sources I selected. Each needs a free Google account.
+Four free AI notebooks, each built from sources I selected. You type questions and they answer from those sources. Each opens in a new tab in Google NotebookLM or Gemini, and Google asks you to sign in with any free Google account (Gmail or other).
 
 <div class="card-grid">
-  <a class="card" href="{{ site.notebook }}" target="_blank" rel="noopener"><span class="card-title">Ask about this site ↗</span><span class="card-text">Quick questions about buildings, computers or board operations, answered from everything on this site.</span></a>
-  <a class="card" href="/technology/ai-guide-for-small-nonprofits/"><span class="card-title">AI Guide for Small Nonprofits</span><span class="card-text">Choosing and using AI safely at a nonprofit with 40 or fewer staff. Interactive, with a starter AI policy and worked examples.</span></a>
-  <a class="card" href="/technology/cloud-workspace-guide/"><span class="card-title">Cloud Workspace Guide</span><span class="card-text">Choosing, setting up or fixing Google Workspace or Microsoft 365 at a small nonprofit, with board checklists and setup advice. Interactive.</span></a>
-  <a class="card" href="/boards/"><span class="card-title">Small Nonprofit Advice</span><span class="card-text">A board mentor built from more than 150 sources on how small nonprofits grow, from founding to 15 to 20 staff.</span></a>
+  <a class="card" href="{{ site.notebook }}" target="_blank" rel="noopener"><span class="card-title">Ask about This Site ↗</span><span class="card-text">Type quick questions about buildings, computers or board operations, answered from everything on this site.</span><span class="card-tag">Interactive · opens in NotebookLM ↗ · Google sign-in</span></a>
+  <a class="card" href="/technology/ai-guide-for-small-nonprofits/"><span class="card-title">Ask the AI Guide</span><span class="card-text">Type your questions about choosing and using AI safely at a nonprofit with 40 or fewer staff. Includes a starter AI policy and worked examples.</span><span class="card-tag">Interactive · opens in Gemini ↗ · Google sign-in</span></a>
+  <a class="card" href="/technology/cloud-workspace-guide/"><span class="card-title">Ask the Cloud Workspace Guide</span><span class="card-text">Type your questions about choosing, setting up or fixing Google Workspace or Microsoft 365 at a small nonprofit, with board checklists and setup advice.</span><span class="card-tag">Interactive · opens in Gemini ↗ · Google sign-in</span></a>
+  <a class="card" href="/boards/"><span class="card-title">Ask the Board Mentor</span><span class="card-text">Small Nonprofit Advice, built from more than 150 sources on how small nonprofits grow, from founding to 15 to 20 staff.</span><span class="card-tag">Interactive · opens in NotebookLM ↗ · Google sign-in</span></a>
 </div>
 
 ## The guides
