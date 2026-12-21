@@ -1,8 +1,8 @@
 ---
 title: AI in Higher Education
-description: An engineering professor's advice to faculty on adapting to AI, with tools grouped by how much effort they take to learn, from chat boxes and NotebookLM to vibe-coding.
+description: An engineering professor's advice to faculty on adapting to AI, with tools grouped by how much effort they take to learn, from chat boxes and Gemini Notebook to vibe-coding.
 order: 1
-updated: 2026-12-05
+updated: 2026-12-21
 ---
 
 I was an engineering professor for 30 years. Here I offer advice to my colleagues that may help them adapt to the new world of AI. As of February 2026 it is very much a work in progress, so expect changes.
@@ -46,15 +46,15 @@ I focus on Google's tools because I've found them the most generally useful, but
 
 **Customized learning:** [Google Learn About](https://learning.google.com/experiments/learn-about/signup)
 
-**Verified document collections (RAG):** [NotebookLM](https://notebooklm.google.com/)
+**Verified document collections (RAG):** [Gemini Notebook](https://notebook.google.com/) (formerly NotebookLM)
 
 - Useful for paper writing and FAQs.
 - My notebooks and documents on education and research, *all with a large AI-generated component.* The notebooks are free, but Google asks you to sign in with any Google account to open them.
     - [Best Practices for Summative Assessment in Large-Scale STEM Higher Education: Navigating the AI Paradigm](https://docs.google.com/document/d/1aEt-DDyQEDf_ftWzo8Y-0q-PlqNwlr4FLS75KMNS9yQ/edit?usp=sharing) (January 2026)
-    - [State-of-the-art education research and teaching tips](https://notebooklm.google.com/notebook/6fd00679-5042-48ad-afdf-c68638c827b7) (December 2025)
-    - [AI in STEM Higher Education Teaching](https://notebooklm.google.com/notebook/ebeddd4c-3afa-400b-b323-5fd1830d1434) (January 2026)
-    - [NotebookLM, AI Research Assistant and Learning Tool](https://notebooklm.google.com/notebook/b365ff07-c193-4c0d-8b6c-a78c8488c160) (November 2025)
-    - [Teaching AI to Teach You with NotebookLM](https://notebooklm.google.com/notebook/9734967c-6fd1-414d-b8e2-98356a9c2f18) (October 2025)
+    - [State-of-the-art education research and teaching tips](https://notebook.google.com/notebook/6fd00679-5042-48ad-afdf-c68638c827b7) (December 2025)
+    - [AI in STEM Higher Education Teaching](https://notebook.google.com/notebook/ebeddd4c-3afa-400b-b323-5fd1830d1434) (January 2026)
+    - [NotebookLM, AI Research Assistant and Learning Tool](https://notebook.google.com/notebook/b365ff07-c193-4c0d-8b6c-a78c8488c160) (November 2025)
+    - [Teaching AI to Teach You with NotebookLM](https://notebook.google.com/notebook/9734967c-6fd1-414d-b8e2-98356a9c2f18) (October 2025)
 
 ### Medium effort
 

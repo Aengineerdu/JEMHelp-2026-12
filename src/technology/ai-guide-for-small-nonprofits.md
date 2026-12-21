@@ -1,6 +1,6 @@
 ---
 title: "Ask the AI Guide: Interactive Notebook"
-cardTag: Interactive · opens in Gemini ↗ · Google sign-in
+cardTag: Interactive · opens in Gemini Notebook ↗ · Google sign-in
 description: Type your questions into a Gemini notebook about choosing and using AI safely at a nonprofit with 40 or fewer staff and no IT department. Includes a starter AI policy and worked examples.
 order: 1.5
 updated: 2026-12-21
