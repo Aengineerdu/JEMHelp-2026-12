@@ -154,6 +154,8 @@ mark.find-hit.current { background: var(--clay); color: #fff; }
 .card:hover { box-shadow: 0 6px 18px rgba(31, 52, 71, .1); transform: translateY(-2px); color: var(--ink); }
 .card-title { font-weight: 600; color: var(--navy); font-size: 1.2rem; line-height: 1.25; }
 .card-text { font-family: var(--sans); font-size: .98rem; color: var(--muted); line-height: 1.45; }
+/* Small type line under a card: article vs. interactive notebook */
+.card-tag { margin-top: auto; padding-top: .35rem; font-family: var(--sans); font-size: .82rem; font-weight: 600; letter-spacing: .02em; color: var(--clay); }
 
 .next-step { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; margin: 2rem 0 .75rem;
   padding: 1rem 1.3rem; background: var(--navy); color: #fff; border-radius: var(--radius); }

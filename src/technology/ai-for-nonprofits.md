@@ -1,12 +1,13 @@
 ---
-title: AI for Nonprofits
-description: Low-to-moderate effort ways small nonprofits can use AI in fundraising, outreach, programs and administration, plus the major AI tools and how I use them.
+title: "AI for Nonprofits: My Guide and Picks"
+cardTag: Article · 4-min read
+description: My take on low-to-moderate effort ways small nonprofits can use AI in fundraising, outreach, programs and administration, plus the major AI tools and how I use them.
 order: 1
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 <div class="callout clay">
-<p><strong>Have a specific question?</strong> Try my interactive <a href="/technology/ai-guide-for-small-nonprofits/">AI Guide for Small Nonprofits</a>. It asks a few quick questions about your organization, then gives advice that fits your data, tools and budget. It also includes a starter AI policy you can adapt.</p>
+<p><strong>Have a specific question?</strong> Use <a href="/technology/ai-guide-for-small-nonprofits/">Ask the AI Guide</a>, my interactive notebook. It asks a few quick questions about your organization, then gives advice that fits your data, tools and budget. It also includes a starter AI policy you can adapt.</p>
 </div>
 
 AI tools are:

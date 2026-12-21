@@ -6,7 +6,7 @@ updated: 2026-12-20
 ---
 
 <div class="callout clay">
-<p><strong>Choosing an office platform?</strong> My interactive <a href="/technology/cloud-workspace-guide/">Cloud Workspace Guide</a> helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
+<p><strong>Choosing an office platform?</strong> My interactive notebook, <a href="/technology/cloud-workspace-guide/">Ask the Cloud Workspace Guide</a>, helps executive directors and boards choose between Google Workspace and Microsoft 365, set it up, and keep files and admin access safe when people leave.</p>
 </div>
 
 Most of my clients are small nonprofits, and a question that comes up again and again is which software is "best" for them. That usually leads to how each program works with the others they use.

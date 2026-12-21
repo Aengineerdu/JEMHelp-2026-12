@@ -1,14 +1,15 @@
 ---
-title: Cloud Workspace Guide for Small Nonprofits
-description: An interactive notebook to help executive directors and boards choose, set up and fix Google Workspace or Microsoft 365 at a nonprofit with fewer than 40 people and at most part-time IT help.
+title: "Ask the Cloud Workspace Guide: Interactive Notebook"
+cardTag: Interactive · opens in Gemini ↗ · Google sign-in
+description: Type your questions into a Gemini notebook that helps executive directors and boards choose, set up and fix Google Workspace or Microsoft 365 at a nonprofit with fewer than 40 people and at most part-time IT help.
 order: 4.5
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 <div class="callout">
-<p><strong>Workspace Setup for Small Nonprofits</strong> is my interactive Gemini Notebook on choosing, setting up or changing Google Workspace or Microsoft 365 at a small nonprofit.</p>
-<p><a class="button" href="{{ site.workspaceNotebook }}" target="_blank" rel="noopener">Open the Cloud Workspace Guide ↗</a></p>
-<p class="signin-note">Free. Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
+<p><strong>Ask the Cloud Workspace Guide</strong> is my interactive Gemini Notebook on choosing, setting up or changing Google Workspace or Microsoft 365 at a small nonprofit. In Gemini it is titled <em>Workspace Setup for Small Nonprofits</em>.</p>
+<p><a class="button" href="{{ site.workspaceNotebook }}" target="_blank" rel="noopener">Ask the Cloud Workspace Guide in Gemini ↗</a></p>
+<p class="signin-note">Opens in Gemini, in a new tab. Free, but Google asks you to sign in with any Google account (Gmail or other) to open it.</p>
 </div>
 
 Google and Microsoft explain the technical steps well, but they leave out the leadership "why." This guide fills that gap for nonprofits with fewer than 40 people and at most part-time IT help. It helps executive directors and boards:
@@ -42,5 +43,6 @@ It is interactive: you have a conversation with it, rather than reading it like 
 ## Related guides and notebooks
 
 - [Google Workspace](/technology/google-workspace/) and [Microsoft 365 for Small Offices](/technology/microsoft-365/) on this site
-- [AI Guide for Small Nonprofits](/technology/ai-guide-for-small-nonprofits/), my interactive notebook on using AI safely
-- [Small Nonprofit Advice](/boards/), a mentor on how small nonprofits and their boards grow
+- [Ask the AI Guide](/technology/ai-guide-for-small-nonprofits/), my interactive notebook on using AI safely
+- [AI for Nonprofits: My Guide and Picks](/technology/ai-for-nonprofits/), my written overview of AI tools
+- [Ask the Board Mentor](/boards/) (Small Nonprofit Advice), a mentor on how small nonprofits and their boards grow
