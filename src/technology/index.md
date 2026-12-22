@@ -2,7 +2,7 @@
 title: Technology & AI
 description: Guides to free and low-cost software, including AI, for small nonprofit offices, and how I can help you choose and use it.
 hub: true
-updated: 2026-12-21
+updated: 2026-12-22
 ---
 
 I've worked with computers for almost fifty years, starting with mainframes and changing with the industry. I ran an architectural business that was "ahead of the curve" in its use of computers, and integrated computers into my teaching for 30 years. I've been at it long enough to be relatively immune to fads. I focus on what makes sense to the end user, not the latest cool tool.
@@ -38,12 +38,13 @@ Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advanta
 | --- | --- | --- |
 | Get my opinions and ideas for using AI at a nonprofit | [AI for Nonprofits: My Guide and Picks](/technology/ai-for-nonprofits/) | A short article on this site |
 | Get advice fitted to your nonprofit, or a starter AI policy | [Ask the AI Guide](/technology/ai-guide-for-small-nonprofits/) | An interactive notebook for nonprofits with 40 or fewer staff |
+| Find out quickly which AI tool fits a task, or whether to skip AI | [Tool Choice Partner]({{ site.toolChoicePartner }}) | A few quick questions on my companion site; no sign-in, and your answers stay in your browser |
 | Look up and compare AI tools by category, or learn habits for using any of them well | [AI Tools and Use]({{ site.aiToolsSite }}) | My separate companion site, for anyone, with its own notebook |
 
 <div class="callout companion">
 <p class="kicker">Companion site</p>
-<p><strong>AI Tools and Use:</strong> a practical guide to choosing AI tools and using them responsibly. It covers eight habits for good results, a list of 65 tools by category (as of December 2026), professional ethics, and a free Gemini Notebook you can ask questions. First built for Drexel civil, architectural and environmental engineering students; most of it is useful to anyone, including small nonprofits.</p>
-<p><a class="button" href="{{ site.aiToolsSite }}" target="_blank" rel="noopener">Visit AI Tools and Use ↗</a></p>
+<p><strong>AI Tools and Use:</strong> a practical guide to choosing AI tools and using them responsibly. It covers eight habits for good results, a list of 80 tools by category (as of December 2026), professional ethics, and a free Gemini Notebook you can ask questions. First built for Drexel civil, architectural and environmental engineering students; most of it is useful to anyone, including small nonprofits.</p>
+<p><a class="button" href="{{ site.aiToolsSite }}" target="_blank" rel="noopener">Visit AI Tools and Use ↗</a> <a class="button" href="{{ site.toolChoicePartner }}" target="_blank" rel="noopener">Find my tool ↗</a></p>
 </div>
 
 ## JEMHelp AI assistants
