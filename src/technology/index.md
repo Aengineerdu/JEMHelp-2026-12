@@ -2,7 +2,7 @@
 title: Technology & AI
 description: Guides to free and low-cost software, including AI, for small nonprofit offices, and how I can help you choose and use it.
 hub: true
-updated: 2026-12-22
+updated: 2026-12-25
 ---
 
 I've worked with computers for almost fifty years, starting with mainframes and changing with the industry. I ran an architectural business that was "ahead of the curve" in its use of computers, and integrated computers into my teaching for 30 years. I've been at it long enough to be relatively immune to fads. I focus on what makes sense to the end user, not the latest cool tool.
@@ -49,7 +49,7 @@ Every nonprofit should join [TechSoup](https://www.techsoup.org) to take advanta
 
 ## JEMHelp AI assistants
 
-Five free AI notebooks, each built from sources I selected. You type questions and they answer from those sources. They all run in Google Gemini Notebook and open in a new tab, and Google asks you to sign in with any free Google account (Gmail or other). The fifth belongs to my companion site, so its card opens a page there that explains the notebook first.
+Five free AI notebooks, each built from sources I selected. You type questions and they answer from those sources. They all run in Google Gemini Notebook and open in a new tab, and Google asks you to sign in with any free Google account (Gmail or other). The fifth belongs to my companion site, so its card opens a page there that explains the notebook first. The last card is different: it opens a page about my three AI Partners, which are guided web pages, not notebooks, and need no Google sign-in.
 
 <div class="card-grid">
   <a class="card" href="{{ site.notebook }}" target="_blank" rel="noopener"><span class="card-title">Ask about This Site ↗</span><span class="card-text">Type quick questions about buildings, computers or board operations, answered from everything on this site.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
@@ -57,6 +57,7 @@ Five free AI notebooks, each built from sources I selected. You type questions a
   <a class="card" href="/technology/cloud-workspace-guide/"><span class="card-title">Ask the Cloud Workspace Guide</span><span class="card-text">Type your questions about choosing, setting up or fixing Google Workspace or Microsoft 365 at a small nonprofit, with board checklists and setup advice.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
   <a class="card" href="/boards/"><span class="card-title">Ask the Board Mentor</span><span class="card-text">Small Nonprofit Advice, built from more than 150 sources on how small nonprofits grow, from founding to 15 to 20 staff.</span><span class="card-tag">Interactive · opens in Gemini Notebook ↗ · Google sign-in</span></a>
   <a class="card companion" href="{{ site.aiToolsSite }}notebook/" target="_blank" rel="noopener"><span class="card-title">AI Tools and Use ↗</span><span class="card-text">Type your questions about which AI tools fit a task and how to use them responsibly. For students, professionals and nonprofits.</span><span class="card-tag">Companion site ↗ · interactive Gemini Notebook · Google sign-in</span></a>
+  <a class="card companion" href="https://aengineerdu.github.io/AI-Partners-Home/" target="_blank" rel="noopener"><span class="card-title">AI Partners for Project Teams ↗</span><span class="card-text">Three guided pages that help a student or nonprofit team define a need, compare solutions or work better together. Each writes a brief to give your AI assistant.</span><span class="card-tag">Companion site ↗ · guided web pages · in testing</span></a>
 </div>
 
 ## The guides
